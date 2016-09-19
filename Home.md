@@ -26,3 +26,5 @@ This is a beautiful girl and she is learning the *Markdown*.May be she will know
 
 1. 有序列表1
 2. 有序列表2
+
+这是 [百度链接](http://baidu.com)
