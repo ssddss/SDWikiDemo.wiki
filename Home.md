@@ -33,3 +33,6 @@ This is a beautiful girl and she is learning the *Markdown*.May be she will know
 分隔线
 ------------
 -分隔
+
+\* 无强调 \*
+* 有强调 *
