@@ -39,3 +39,7 @@ This is a beautiful girl and she is learning the *Markdown*.May be she will know
 *strong*
 
 ![图片](http://pic.sc.chinaz.com/files/pic/pic9/201508/apic14052.jpg)
+
+     {
+this is code
+}
