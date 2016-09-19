@@ -45,4 +45,5 @@ This is a beautiful girl and she is learning the *Markdown*.May be she will know
      {
     this is code
     }
-'my code'
+
+<http://baidu.com>
