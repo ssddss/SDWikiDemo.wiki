@@ -37,3 +37,5 @@ This is a beautiful girl and she is learning the *Markdown*.May be she will know
 \*无强调\*
 
 *strong*
+
+![图片](http://pic.sc.chinaz.com/files/pic/pic9/201508/apic14052.jpg)
