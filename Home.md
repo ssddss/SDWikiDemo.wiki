@@ -30,3 +30,6 @@ This is a beautiful girl and she is learning the *Markdown*.May be she will know
 这是 [百度链接](http://baidu.com)
 
 ************
+*分隔线
+------------
+-分隔
