@@ -47,3 +47,5 @@ This is a beautiful girl and she is learning the *Markdown*.May be she will know
     }
 
 <http://baidu.com>
+
+![图片](https://github.com/ssddss/SDWikiDemo/blob/master/标注尺寸对应表副本.png)
