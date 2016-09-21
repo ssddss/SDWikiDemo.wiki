@@ -45,8 +45,7 @@ This is a beautiful girl and she is learning the *Markdown*.May be she will know
      
     this is code
     
-
-(`myFunction)
+````myFunction````
 
 <http://baidu.com>
 
